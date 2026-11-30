@@ -1,23 +1,20 @@
-"""
-3Sum
+#"""
+#3Sum
 
-Given an integer array nums, find all unique triplets [nums[i], nums[j], nums[k]]
-where i, j, and k are distinct indices, such that the three elements sum to zero.
+#Given an integer array nums, find all unique triplets [nums[i], nums[j], nums[k]]
+#where i, j, and k are distinct indices, such that the three elements sum to zero.
 
-The result must not contain any duplicate triplets.
-The order of the output and the order of elements within each triplet does not matter.
+#The result must not contain any duplicate triplets.
+#The order of the output and the order of elements within each triplet does not matter.
 
-Approach: Sort + Two Pointers
-  1. Sort the array.
-  2. Fix one number nums[i], then use two pointers (left, right) on the rest
-     to find pairs that sum to -nums[i].
-  3. Skip duplicate values so each triplet appears only once.
+#Approach: Sort + Two Pointers
+ # 1. Sort the array.
+ # 2. Fix one number nums[i], then use two pointers (left, right) on the rest
+ #    to find pairs that sum to -nums[i].
+#  3. Skip duplicate values so each triplet appears only once.
 
-Time:  O(n^2)  - sorting is O(n log n), plus an O(n) scan for each i
-Space: O(1) extra (not counting the output and sort)
-"""
-
-from typing import List
+#Time:  O(n^2)  - sorting is O(n log n), plus an O(n) scan for each i
+#Space: O(1) extra (not counting the output and sort)
 
 
 def three_sum(nums: List[int]) -> List[List[int]]:
